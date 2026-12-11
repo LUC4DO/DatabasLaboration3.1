@@ -25,13 +25,17 @@ public class Main {
         // Meny val
         boolean exit = false;
         while (!exit) {
-            switch (IO.readln("Welcome!\nPlease enter one of the following options:\n" +
-                    "1: Create a new person in the database\n" +
-                    "2: Show all persons in the database\n" +
-                    "0: Exit application\n")) {
+            switch (IO.readln("""
+                    
+                    Please enter one of the following options:
+                    1: Create a new person in the database
+                    2: Show all persons in the database
+                    0: Exit application
+                    """)) {
                 case "1" -> addPersonToDatabase();
                 case "2" -> showAllPersonsInDatabase();
                 case "0" -> exit = true;
+                default -> IO.println("Wrong Input, try again!");
             }
         }
     }
